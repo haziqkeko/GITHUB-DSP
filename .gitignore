@@ -1,12 +1,31 @@
-﻿# Confidential Rapid Rail data
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
+﻿# Raw & processed datasets
+data/raw/*.xlsx
+data/raw/*.csv
+processed_outputs/*.csv
 
-# Python & Jupyter cache
+# Keep empty folder structure tracked
+!data/raw/.gitkeep
+!processed_outputs/.gitkeep
+!report_exports/tables/.gitkeep
+!report_exports/figures/.gitkeep
+
+# Local archive & build artifacts
+_archive/
+.dist/
+
+# Python & virtual environments
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
 .venv/
+venv/
 env/
+
+# Jupyter & IDE files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS & temporary Office lock files
+.DS_Store
+Thumbs.db
+~$*.xlsx
