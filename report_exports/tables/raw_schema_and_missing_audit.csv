@@ -1,0 +1,102 @@
+col_index,column_name,dtype,non_null_count,missing_count,missing_pct,unique_non_null,sample_values
+0,NO.,float64,0,804,100.0,0,
+1,UID,str,804,0,0.0,804,RR010126/852/1/OTH | RR010126/956/2/ROL | RR010126/1111/3/ROL
+2,DATE,datetime64[us],804,0,0.0,31,2026-01-01 | 2026-01-02 | 2026-01-03
+3,REAL TIME (REO),int64,804,0,0.0,543,852 | 956 | 1111
+4,INCIDENT DESCRIPTION,str,804,0,0.0,802,"Di/Dt alarm TJZ feeder#4 open,no train in vicinity. Feeder#4 managed to close by SCADA after advice by PS TSI21442.
+
+Reading : DiDt TJZ F4 17133A
+
+Regarding this matter didt TJZ F#4 guideway already sweep by foot and found arching effect at back power rail TS 0997 SB. Track safe for train movement. 
+
+TNM id:- MSY11163 & AAZ20226
+ML1:- HALIM SUHAIMI | Train 93 (KLAV27) is required to exit and disembark passengers at ARDS due to BAM keep halted. Induced one headway. Replace Tr24
+Passengers capacity: W2. TO SS24656. CE M3: EUSOFFE | Tr63 timeout at SBD while moving from Storage Lane 4 to EN03 at Track Section 6468 Loop 3-22. RSD acknowledged. No impact to service.
+
+1138H - Tr63 successful reentered toward EN03. EC: 763-2C, 863-Dormant
+
+YARD:- AZRI"
+5,LOCATION TYPE,str,746,58,7.21,2,Station | Depot
+6,LOCATION DETAILS,str,746,58,7.21,38,ARD | SBD | SSB
+7,SUB LOCATION,str,127,677,84.2,108,"TJZ | Storage Lane 4 to EN03 at Track Section 6468 Loop 3-22 | TBHN, TJAN, UNIN & UNIS"
+8,DIRECTION,str,655,149,18.53,3,Southbound/Downbeam/Downtrack | Northbound/Upbeam/Uptrack | Both
+9,Location,float64,0,804,100.0,0,
+10,"TRAIN ID / 
+STATION ID / EQUIPMENT",float64,712,92,11.44,74,93.0 | 63.0 | 55.0
+11,EQUIPMENT ID,object,453,351,43.66,130,VOBC 855 | VOBC 897 | VOBC 783
+12,Train Type,str,711,93,11.57,4,4 Car (KLAV27) | 4 Car (818) | 4 Car (KLAV14)
+13,TO On Board,str,804,0,0.0,2,Yes - On board train | No
+14,TO ID (CALLSIGN),float64,0,804,100.0,0,
+15,DEPARTMENT,str,804,0,0.0,8,Others | Rolling Stock | Signalling and Communication
+16,TRAIN REMOVAL,str,804,0,0.0,3,"No | Yes (Siding, Pocket, TT, etc) | Yes (Depot)"
+17,NUMBER OF TRAIN BUNCHING,int64,804,0,0.0,1,0
+18,ASP START TIME,int64,804,0,0.0,1,0
+19,SERVICE AFFECTING FAILURE (SAF),str,804,0,0.0,1,No
+20,INCIDENT CATEGORY,str,804,0,0.0,5,Others | Train Related | System Related
+21,RISK CATEGORY,float64,0,804,100.0,0,
+22,SERVICE DOWNTIME (Minutes),int64,804,0,0.0,1,0
+23,"START TIME DISEMBARK PASSENGER
+(if any)",float64,0,804,100.0,0,
+24,"PASSENGER DISEMBARK DURATION
+(Minutes)
+(if any)",float64,0,804,100.0,0,
+25,SERVICE DOWNTIME WITH HEADWAY MINUS DISEMBARK (Minutes),int64,804,0,0.0,1,0
+26,SERVICE DOWNTIME WITH HEADWAY MINUS DISEMBARK RANGE,str,804,0,0.0,1,<=5 Min
+27,HEADWAY,float64,0,804,100.0,0,
+28,SERVICE DOWNTIME MINUS DISEMBARK MINUS HEADWAY (Minutes),int64,804,0,0.0,1,0
+29,SERVICE DOWNTIME MINUS DISEMBARK MINUS HEADWAY RANGE,str,804,0,0.0,1,<=5 Min
+30,"RELEVANT FAILURE 
+(YES / NO)",str,804,0,0.0,1,No
+31,TRAIN RETURN TO DEPOT,str,804,0,0.0,2,No | Yes
+32,METHOD TRAIN REMOVAL,str,804,0,0.0,2,No | OCC Auto
+33,"IMMEDIATE ACTION TAKEN
+BY OPERATION",str,573,231,28.73,51,"Exit train.
+Disembark passenger. | Verify customer condition. | Reset PIES."
+34,"REMARKS/ADDITIONAL NOTES
+BY OPERATION
+(if any)",str,18,786,97.76,1,DI/DT
+35,FAILURE ALARM,str,763,41,5.1,78,BAM halted | Timed out | Train Ebed
+36,ROOT CAUSE,str,772,32,3.98,102,Reported BAM halted | VOBC halted | Reported FC8
+37,SUBSYSTEM,str,784,20,2.49,29,DI/DT | Brake Assurance Monitor | Train Control
+38,SUB-SUBSYSTEM,str,771,33,4.1,43,Brake Assurance Monitor | Electronic Unit | Tachometer
+39,SUB-SUB-SUBSYSTEM,str,804,0,0.0,1,NDR
+40,"OEM OF 
+SUB-SUBSYSTEM
+(For Relevant Failure Only)",str,804,0,0.0,1,NDR
+41,IMMEDIATE ACTION TAKEN  BY ENGINEERING / FMAD / RAIL OTS / OPERATION / OTHERS,str,775,29,3.61,399,Reset & tested OK | Rescue & Reenter | 155 - PP11 Velocity Signal Fault  Replaced TM2FB                                                                   Replaced Tacho Drive Assy                                                                                                                                                 455 - PP31 Velocity Signal Fault                                                                                                                                                                                  Replaced TM5FB
+42,MEDIUM TERM ACTION (3-6 MONTHS),str,804,0,0.0,1,NDR
+43,"LONG TERM ACTION
+(MORE THAN 6 MONTHS)",str,804,0,0.0,1,NDR
+44,TARGET START DATE,str,804,0,0.0,1,NDR
+45,TARGET END DATE,str,804,0,0.0,1,NDR
+46,"REMARKS / ADDITIONAL NOTES
+BY ENGINEER
+(if any)",str,804,0,0.0,2,NDR | Under Monitoring
+47,"RELEVANT FAILURE WITH EXCLUSION
+(YES / NO)",str,804,0,0.0,1,No
+48,EXCLUSION JUSTIFICATION,float64,0,804,100.0,0,
+49,SECTION / UNIT,float64,0,804,100.0,0,
+50,"DELAY 
+(Minutes)
+[minus headway]",float64,0,804,100.0,0,
+51,"DELAY 
+RANGE",float64,0,804,100.0,0,
+52,SERVICE DOWNTIME RANGE,float64,0,804,100.0,0,
+53,"DELAY 
+(NOT MINUS HEADWAY)",float64,0,804,100.0,0,
+54,OPERATION RELATED,str,804,0,0.0,3,YES | DEPOH | NO
+55,FINAL ANALYSIS,str,804,0,0.0,2,YES | NO
+56,FINAL ANALYSIS WITH EXCLUSION,str,804,0,0.0,2,NRFE | NOT RELATED
+57,FINAL DOWNTIME,int64,804,0,0.0,1,0
+58,TIME,int64,804,0,0.0,543,852 | 956 | 1111
+59,OPERATION TIME,str,804,0,0.0,2,YES | NO
+60,PEAK HOUR,str,804,0,0.0,3,AM | NO | PM
+61,MONTH,int64,804,0,0.0,1,1
+62,YEAR,int64,804,0,0.0,1,2026
+63,LINE,str,804,0,0.0,1,KJL
+64,System,str,804,0,0.0,5,OTHERS | RS | SIG
+65,Ishikawa link,float64,0,804,100.0,0,
+66,FAILURE CATEGORY,float64,0,804,100.0,0,
+67,STATUS (OPEN/ PROGRESS/ CLOSED),float64,0,804,100.0,0,
+68,DATE RECTIFY,float64,0,804,100.0,0,
+69,EXCLUSION ASSESSMENT - FINAL ANALYSIS,str,804,0,0.0,2,NRFE | NOT RELATED

@@ -1,0 +1,11 @@
+column,class_label,count,pct
+INCIDENT CATEGORY,Train Related,685,85.2
+INCIDENT CATEGORY,System Related,78,9.7
+INCIDENT CATEGORY,Others,31,3.86
+INCIDENT CATEGORY,Passenger Related,7,0.87
+INCIDENT CATEGORY,Track Related,3,0.37
+System,RS,685,85.2
+System,SIG,54,6.72
+System,OTHERS,44,5.47
+System,POW,18,2.24
+System,TNM,3,0.37

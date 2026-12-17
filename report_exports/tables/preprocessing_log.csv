@@ -1,0 +1,7 @@
+﻿timestamp,step,action,rows_before,rows_after,cols_before,cols_after,details
+2026-12-17 21:30:51,1_load_and_headers,Loaded raw Excel file and standardized all column headers permanently,804,804,70,70,"Cleaned 16 headers (removed ZWSP, NBSP, newlines, and extra spaces)."
+2026-12-17 21:30:51,2_feature_selection,Applied Notebook 1 feature selection matrix,804,804,70,9,"Dropped 61 columns (48 NB1 DROP + 13 unretained REVIEW). Kept 9 columns (8 NB1 KEEP + UID for row traceability): ['UID', 'DATE', 'INCIDENT DESCRIPTION', 'LOCATION TYPE', 'Train Type', 'INCIDENT CATEGORY', 'OPERATION TIME', 'PEAK HOUR', 'System']"
+2026-12-17 21:30:51,3_missing_values,Filled optional categorical nulls with 'Unknown'; verified 0 nulls in text & targets,804,804,9,9,"Filled counts: {'LOCATION TYPE': 58, 'Train Type': 93}; Critical column nulls remaining: 0"
+2026-12-17 21:30:51,4_minimal_text_trim,Trimmed outer/repeated whitespace and flattened line breaks while preserving original wording,804,804,9,9,"No lowercasing, stopword removal, stemming, or lemmatization applied (baseline stage)."
+2026-12-17 21:30:51,5_quality_flags,"Added word/char counts, is_length_outlier, and is_dup_description flags",804,804,9,13,"IQR upper bound=73.00 words (Q1=28.0, Q3=46.0); is_length_outlier=True: 49 rows; is_dup_description=True: 4 rows (2 repeated beyond first). Zero rows deleted."
+2026-12-17 21:30:51,6_export,Exported baseline cleaned dataset and preprocessing log,804,804,13,13,Saved to processed_outputs/kelana_jaya_cleaned.csv and report_exports/tables/preprocessing_log.csv

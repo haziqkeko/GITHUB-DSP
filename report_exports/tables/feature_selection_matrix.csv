@@ -1,0 +1,89 @@
+col_index,column_name,missing_pct,decision,role,reason
+0,NO.,100.0,DROP,empty,100% missing values
+1,UID,0.0,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+2,DATE,0.0,KEEP,reporting_metadata,Operational reporting metadata
+3,REAL TIME (REO),0.0,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+4,INCIDENT DESCRIPTION,0.0,KEEP,nlp_input,Primary incident text field
+5,LOCATION TYPE,7.21,KEEP,reporting_metadata,Operational reporting metadata
+6,LOCATION DETAILS,7.21,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+7,SUB LOCATION,84.2,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+8,DIRECTION,18.53,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+9,Location,100.0,DROP,empty,100% missing values
+10,"TRAIN ID / 
+STATION ID / EQUIPMENT",11.44,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+11,EQUIPMENT ID,43.66,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+12,Train Type,11.57,KEEP,reporting_metadata,Operational reporting metadata
+13,TO On Board,0.0,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+14,TO ID (CALLSIGN),100.0,DROP,empty,100% missing values
+15,DEPARTMENT,0.0,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+16,TRAIN REMOVAL,0.0,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+17,NUMBER OF TRAIN BUNCHING,0.0,DROP,constant_value,Zero variance (single unique value)
+18,ASP START TIME,0.0,DROP,constant_value,Zero variance (single unique value)
+19,SERVICE AFFECTING FAILURE (SAF),0.0,DROP,constant_value,Zero variance (single unique value)
+20,INCIDENT CATEGORY,0.0,KEEP,target,100% populated classification target
+21,RISK CATEGORY,100.0,DROP,empty,100% missing values
+22,SERVICE DOWNTIME (Minutes),0.0,DROP,constant_value,Zero variance (single unique value)
+23,"START TIME DISEMBARK PASSENGER
+(if any)",100.0,DROP,empty,100% missing values
+24,"PASSENGER DISEMBARK DURATION
+(Minutes)
+(if any)",100.0,DROP,empty,100% missing values
+25,SERVICE DOWNTIME WITH HEADWAY MINUS DISEMBARK (Minutes),0.0,DROP,constant_value,Zero variance (single unique value)
+26,SERVICE DOWNTIME WITH HEADWAY MINUS DISEMBARK RANGE,0.0,DROP,constant_value,Zero variance (single unique value)
+27,HEADWAY,100.0,DROP,empty,100% missing values
+28,SERVICE DOWNTIME MINUS DISEMBARK MINUS HEADWAY (Minutes),0.0,DROP,constant_value,Zero variance (single unique value)
+29,SERVICE DOWNTIME MINUS DISEMBARK MINUS HEADWAY RANGE,0.0,DROP,constant_value,Zero variance (single unique value)
+30,"RELEVANT FAILURE 
+(YES / NO)",0.0,DROP,constant_value,Zero variance (single unique value)
+31,TRAIN RETURN TO DEPOT,0.0,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+32,METHOD TRAIN REMOVAL,0.0,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+33,"IMMEDIATE ACTION TAKEN
+BY OPERATION",28.73,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+34,"REMARKS/ADDITIONAL NOTES
+BY OPERATION
+(if any)",97.76,DROP,constant_value,Zero variance (single unique value)
+35,FAILURE ALARM,5.1,DROP,leakage_risk,Post-incident engineering or assessment flag
+36,ROOT CAUSE,3.98,DROP,leakage_risk,Post-incident engineering or assessment flag
+37,SUBSYSTEM,2.49,DROP,leakage_risk,Post-incident engineering or assessment flag
+38,SUB-SUBSYSTEM,4.1,DROP,leakage_risk,Post-incident engineering or assessment flag
+39,SUB-SUB-SUBSYSTEM,0.0,DROP,constant_value,Zero variance (single unique value)
+40,"OEM OF 
+SUB-SUBSYSTEM
+(For Relevant Failure Only)",0.0,DROP,constant_value,Zero variance (single unique value)
+41,IMMEDIATE ACTION TAKEN  BY ENGINEERING / FMAD / RAIL OTS / OPERATION / OTHERS,3.61,DROP,leakage_risk,Post-incident engineering or assessment flag
+42,MEDIUM TERM ACTION (3-6 MONTHS),0.0,DROP,constant_value,Zero variance (single unique value)
+43,"LONG TERM ACTION
+(MORE THAN 6 MONTHS)",0.0,DROP,constant_value,Zero variance (single unique value)
+44,TARGET START DATE,0.0,DROP,constant_value,Zero variance (single unique value)
+45,TARGET END DATE,0.0,DROP,constant_value,Zero variance (single unique value)
+46,"REMARKS / ADDITIONAL NOTES
+BY ENGINEER
+(if any)",0.0,DROP,leakage_risk,Post-incident engineering or assessment flag
+47,"RELEVANT FAILURE WITH EXCLUSION
+(YES / NO)",0.0,DROP,constant_value,Zero variance (single unique value)
+48,EXCLUSION JUSTIFICATION,100.0,DROP,empty,100% missing values
+49,SECTION / UNIT,100.0,DROP,empty,100% missing values
+50,"DELAY 
+(Minutes)
+[minus headway]",100.0,DROP,empty,100% missing values
+51,"DELAY 
+RANGE",100.0,DROP,empty,100% missing values
+52,SERVICE DOWNTIME RANGE,100.0,DROP,empty,100% missing values
+53,"DELAY 
+(NOT MINUS HEADWAY)",100.0,DROP,empty,100% missing values
+54,OPERATION RELATED,0.0,DROP,leakage_risk,Post-incident engineering or assessment flag
+55,FINAL ANALYSIS,0.0,DROP,leakage_risk,Post-incident engineering or assessment flag
+56,FINAL ANALYSIS WITH EXCLUSION,0.0,DROP,leakage_risk,Post-incident engineering or assessment flag
+57,FINAL DOWNTIME,0.0,DROP,constant_value,Zero variance (single unique value)
+58,TIME,0.0,REVIEW,unassigned,Confirm keep/drop before Notebook 2
+59,OPERATION TIME,0.0,KEEP,reporting_metadata,Operational reporting metadata
+60,PEAK HOUR,0.0,KEEP,reporting_metadata,Operational reporting metadata
+61,MONTH,0.0,DROP,constant_value,Zero variance (single unique value)
+62,YEAR,0.0,DROP,constant_value,Zero variance (single unique value)
+63,LINE,0.0,DROP,constant_value,Zero variance (single unique value)
+64,System,0.0,KEEP,target,100% populated classification target
+65,Ishikawa link,100.0,DROP,empty,100% missing values
+66,FAILURE CATEGORY,100.0,DROP,empty,100% missing values
+67,STATUS (OPEN/ PROGRESS/ CLOSED),100.0,DROP,empty,100% missing values
+68,DATE RECTIFY,100.0,DROP,empty,100% missing values
+69,EXCLUSION ASSESSMENT - FINAL ANALYSIS,0.0,DROP,leakage_risk,Post-incident engineering or assessment flag
